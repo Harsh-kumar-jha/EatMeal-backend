@@ -8,7 +8,11 @@
     "build": "tsc",
     "start": "node dist/server.js",
     "lint": "eslint . --ext .ts",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "migration:generate": "ts-node src/database/migrationRunner.ts generate",
+    "migration:run": "ts-node src/database/migrationRunner.ts run",
+    "migration:revert": "ts-node src/database/migrationRunner.ts revert",
+    "migration:status": "ts-node src/database/migrationRunner.ts status"
   },
   "keywords": [],
   "author": "",

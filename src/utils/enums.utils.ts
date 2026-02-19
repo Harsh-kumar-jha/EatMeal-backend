@@ -27,3 +27,13 @@ export enum DatabaseType {
   SQLSERVER = "mssql",
   ORACLE = "oracle",
 }
+
+export enum UserRole {
+  ADMIN = "admin",
+  USER = "user",
+  VENDOR = "vendor",
+}
+
+export enum EntitiesName {
+  USER = "users"
+}

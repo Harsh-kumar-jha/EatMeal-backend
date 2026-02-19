@@ -6,10 +6,9 @@ export class Server {
   private readonly port: number;
   private readonly server: http.Server;
 
-  constructor() {
+  constructor(app: App) {
     this.port = env.PORT;
 
-    const app = new App();
     this.server = http.createServer(app.app);
 
     this.registerProcessHandlers();
@@ -56,4 +55,6 @@ export class Server {
 /**
  * Entry point
  */
-new Server().start();
+App.create().then((app) => {
+  new Server(app).start();
+});
